@@ -12,7 +12,7 @@ FEEDS = [
     "https://www.fly4free.com/feed/",
 ]
 # Only alert if the title/summary contains ANY of these (case-insensitive). Empty list = alert on everything.
-LOCATION_KEYWORDS = []
+LOCATION_KEYWORDS = ["auckland", "new zealand", "oceania", "australia", "sydney", "worldwide", "global", "wellington", "christchurch", "nz", "akl", "chc", "wel"]
 # Extra-urgent wording gets a high-priority push
 URGENT_WORDS = ["error fare", "mistake fare", "glitch", "erreur", "pricing error"]
 # Optional: only alert on deals mentioning these (e.g. ["business", "first"]). Empty = ignore.
